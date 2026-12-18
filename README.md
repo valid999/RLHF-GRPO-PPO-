@@ -1,4 +1,4 @@
-# RLHF, PPO & GRPO: Reinforcement Learning for LLM Alignment
+# RLHF , PPO & GRPO: Reinforcement Learning for LLM Alignment
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Status: In Progress](https://img.shields.io/badge/Status-In%20Progress-orange.svg)](#project-status)
