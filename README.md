@@ -4,7 +4,7 @@
 
 [![Status: In Progress](https://img.shields.io/badge/Status-In%20Progress-orange.svg)](#project-status) 
 
-[![Research Area](https://img.shields.io/badge/Research-LLM%20Post--Training-purple.svg)](#overview)
+[![Research Area](https://img.shields.io/badge/Research-LLM%20Post--Training-purple.svg)](#overview) 
 
 A research-oriented project exploring **Reinforcement Learning from Human Feedback (RLHF)**, **Proximal Policy Optimization (PPO)**, and **Group Relative Policy Optimization (GRPO)** for training and aligning large language models (LLMs).
 
