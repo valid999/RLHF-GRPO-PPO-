@@ -32,6 +32,8 @@ This repository is intended to evolve into a collection of technical explanation
 - [Planned Repository Structure](#planned-repository-structure)
 - [Roadmap](#roadmap)
 - [Research References](#research-references)
+
+- 
 - [Contributing](#contributing)
 - [License](#license)
 
