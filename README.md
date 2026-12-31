@@ -21,6 +21,8 @@ This repository is intended to evolve into a collection of technical explanation
 - [Overview](#overview)
 
 - [Research Objectives](#research-objectives)
+
+- 
 - [Understanding the Methods](#understanding-the-methods)
 - [RLHF vs. PPO vs. GRPO](#rlhf-vs-ppo-vs-grpo)
 - [Conceptual Training Workflows](#conceptual-training-workflows)
