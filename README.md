@@ -10,7 +10,7 @@ A research-oriented project exploring **Reinforcement Learning from Human Feedba
 
 The goal is to build a structured, reproducible foundation for understanding how reinforcement learning can improve model behaviour, instruction following, reasoning, and alignment with human preferences.
 
-This repository is intended to evolve into a collection of technical explanations, algorithmic implementations, experiments, and evaluations covering modern LLM post-training methods.
+This repository is intended to evolve into a collection of technical explanations, algorithmic implementations, experiments, and evaluations covering modern LLM post-training methods. 
 
 > **Project status:** Early-stage repository. The current repository contains the initial README and license. Algorithm implementations, training pipelines, and experimental results are planned additions and are not yet included.
 
