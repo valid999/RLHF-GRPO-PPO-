@@ -8,7 +8,7 @@
 
 A research-oriented project exploring **Reinforcement Learning from Human Feedback (RLHF)**, **Proximal Policy Optimization (PPO)**, and **Group Relative Policy Optimization (GRPO)** for training and aligning large language models (LLMs).
 
-The goal is to build a structured, reproducible foundation for understanding how reinforcement learning can improve model behaviour, instruction following, reasoning, and alignment with human preferences.
+The goal is to build a structured, reproducible foundation for understanding how reinforcement learning can improve model behaviour, instruction following, reasoning, and alignment with human preferences. 
 
 This repository is intended to evolve into a collection of technical explanations, algorithmic implementations, experiments, and evaluations covering modern LLM post-training methods. 
 
